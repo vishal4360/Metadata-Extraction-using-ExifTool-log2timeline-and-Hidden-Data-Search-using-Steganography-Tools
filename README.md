@@ -1,4 +1,6 @@
 # Metadata-Extraction-using-ExifTool-log2timeline-and-Hidden-Data-Search-using-Steganography-Tools
+# NAME: vishal.c
+# REG NO: 212224100062
 ## AIM:
 To extract metadata, perform timeline analysis, and search for hidden data using forensic tools like ExifTool, log2timeline, and steganography detection tools.
 ## REQUIREMENTS
@@ -58,6 +60,7 @@ exiftool -r /path/to/folder
 
 - ```-GPSLatitude -GPSLongitude: Extract GPS data```
 
+<img width="955" height="910" alt="image" src="https://github.com/user-attachments/assets/b36d391b-b4b0-4c96-b6d8-18ed1ec94b48" />
 
 
 ### install log2timeline
@@ -73,12 +76,16 @@ sudo apt install steghide -y
 steghide embed -cf /home/kali/Downloads/wallpaper.jpg -ef /home/kali/Downloads/secret.txt
 ```
 
+<img width="955" height="910" alt="image" src="https://github.com/user-attachments/assets/e049b614-a4cc-4a08-bffe-77b5e2f60b94" />
+
 
 - **Extract hidden data:**
 ```
 steghide extract -sf hidden.jpg
 
 ```
+
+<img width="955" height="910" alt="image" src="https://github.com/user-attachments/assets/43109267-9c48-49fb-bc05-773f9e0d1515" />
 
 
 ### Using binwalk – for file analysis
@@ -89,6 +96,9 @@ binwalk suspicious.jpg
 ```bash
 binwalk /home/kali/Downloads/wallpaper.jpg
 ```
+
+<img width="955" height="910" alt="image" src="https://github.com/user-attachments/assets/0c8e2d06-eea1-4c2c-9e6a-03fe6ef09234" />
+
 
 
 ## RESULT:
